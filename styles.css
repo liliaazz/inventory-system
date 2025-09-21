@@ -1,0 +1,84 @@
+/* styles.css */
+
+/* Arrière-plan */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fbfd;
+  margin: 0;
+}
+
+
+/* Conteneur principal */
+form {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* Titre et description */
+h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+/* h1::before {
+  content: url('');
+  display: block;
+  font-size: 40px;
+  margin-bottom: 10px;
+} */
+
+p {
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  margin: 10px 0 5px;
+  color: #334155;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #22c55e;
+  outline: none;
+  box-shadow: 0 0 4px rgba(34, 197, 94, 0.4);
+}
+
+/* Bouton */
+button {
+  margin-top: 20px;
+  background-color: #22c55e;
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #16a34a;
+}
+
